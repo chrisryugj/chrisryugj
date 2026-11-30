@@ -50,32 +50,32 @@ const gomdori = {
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/Docufinder"><b>Docufinder</b></a></td>
-  <td align="right">★&nbsp;<!--stars:Docufinder-->680<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:Docufinder-->685<!--/stars--></td>
   <td>파일을 찾지 말고, 내용을 찾으세요. 로컬 문서 본문 검색</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/korean-dart-mcp"><b>korean-dart-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:korean-dart-mcp-->127<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:korean-dart-mcp-->129<!--/stars--></td>
   <td>OpenDART 전자공시 MCP. 83개 API → 15개 도구, 재무·지분·첨부까지</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/korean-stats-mcp"><b>korean-stats-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:korean-stats-mcp-->105<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:korean-stats-mcp-->106<!--/stars--></td>
   <td>KOSIS 통계 MCP. 이제 사이트에 들어가지 않습니다</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/kordoc-ai"><b>kordoc-ai</b></a></td>
-  <td align="right">★&nbsp;<!--stars:kordoc-ai-->88<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:kordoc-ai-->89<!--/stars--></td>
   <td>HWP·PDF·Office 변환·요약·비교·병합 데스크톱 앱</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/archhub-mcp"><b>archhub-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:archhub-mcp-->79<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:archhub-mcp-->80<!--/stars--></td>
   <td>국토부 건축HUB MCP. 건축물대장·인허가·노후건축물 분석</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/korean-patent-mcp"><b>korean-patent-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:korean-patent-mcp-->64<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:korean-patent-mcp-->66<!--/stars--></td>
   <td>KIPRIS 특허·상표·디자인 검색 MCP</td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@ const gomdori = {
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/fable-ish"><b>fable-ish</b></a></td>
-  <td align="right">★&nbsp;<!--stars:fable-ish-->42<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:fable-ish-->43<!--/stars--></td>
   <td>Claude Code 검증 게이트. 검증 전엔 done이라 말하지 않는다</td>
 </tr>
 <tr>
