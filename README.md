@@ -50,22 +50,22 @@ const gomdori = {
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/Docufinder"><b>Docufinder</b></a></td>
-  <td align="right">★&nbsp;<!--stars:Docufinder-->690<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:Docufinder-->695<!--/stars--></td>
   <td>파일을 찾지 말고, 내용을 찾으세요. 로컬 문서 본문 검색</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/korean-dart-mcp"><b>korean-dart-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:korean-dart-mcp-->132<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:korean-dart-mcp-->133<!--/stars--></td>
   <td>OpenDART 전자공시 MCP. 83개 API → 15개 도구, 재무·지분·첨부까지</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/korean-stats-mcp"><b>korean-stats-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:korean-stats-mcp-->110<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:korean-stats-mcp-->111<!--/stars--></td>
   <td>KOSIS 통계 MCP. 이제 사이트에 들어가지 않습니다</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/kordoc-ai"><b>kordoc-ai</b></a></td>
-  <td align="right">★&nbsp;<!--stars:kordoc-ai-->97<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:kordoc-ai-->98<!--/stars--></td>
   <td>HWP·PDF·Office 변환·요약·비교·병합 데스크톱 앱</td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@ const gomdori = {
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/fable-ish"><b>fable-ish</b></a></td>
-  <td align="right">★&nbsp;<!--stars:fable-ish-->44<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:fable-ish-->45<!--/stars--></td>
   <td>Claude Code 검증 게이트. 검증 전엔 done이라 말하지 않는다</td>
 </tr>
 <tr>
