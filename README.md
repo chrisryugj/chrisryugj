@@ -45,22 +45,22 @@ const gomdori = {
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/kordoc"><b>kordoc</b></a></td>
-  <td align="right">★&nbsp;<!--stars:kordoc-->3.3k<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:kordoc-->3.4k<!--/stars--></td>
   <td>모두 파싱해버리겠다. HWP·HWPX·PDF·Office → Markdown</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/Docufinder"><b>Docufinder</b></a></td>
-  <td align="right">★&nbsp;<!--stars:Docufinder-->695<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:Docufinder-->696<!--/stars--></td>
   <td>파일을 찾지 말고, 내용을 찾으세요. 로컬 문서 본문 검색</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/korean-dart-mcp"><b>korean-dart-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:korean-dart-mcp-->133<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:korean-dart-mcp-->136<!--/stars--></td>
   <td>OpenDART 전자공시 MCP. 83개 API → 15개 도구, 재무·지분·첨부까지</td>
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/korean-stats-mcp"><b>korean-stats-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:korean-stats-mcp-->111<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:korean-stats-mcp-->113<!--/stars--></td>
   <td>KOSIS 통계 MCP. 이제 사이트에 들어가지 않습니다</td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@ const gomdori = {
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/korean-patent-mcp"><b>korean-patent-mcp</b></a></td>
-  <td align="right">★&nbsp;<!--stars:korean-patent-mcp-->70<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:korean-patent-mcp-->71<!--/stars--></td>
   <td>KIPRIS 특허·상표·디자인 검색 MCP</td>
 </tr>
 <tr>
@@ -105,7 +105,7 @@ const gomdori = {
 </tr>
 <tr>
   <td><a href="https://github.com/chrisryugj/lexdiff"><b>lexdiff</b></a></td>
-  <td align="right">★&nbsp;<!--stars:lexdiff-->16<!--/stars--></td>
+  <td align="right">★&nbsp;<!--stars:lexdiff-->17<!--/stars--></td>
   <td>한국 법령 AI 검색. 자연어 질문 → 원문 근거 답변</td>
 </tr>
 </table>
